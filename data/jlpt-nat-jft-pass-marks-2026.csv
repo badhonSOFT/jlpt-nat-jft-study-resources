@@ -1,0 +1,10 @@
+exam,level,max_score,pass_mark,section_cutoff,typical_duration_min,primary_visa_use,free_cbt_url
+JLPT,N5,180,80,"38/120 (Lang+Read), 19/60 (Listen)",90,Japan Student Visa (COE),https://nihongobd.com/jlpt-n5-mock-test
+JLPT,N4,180,90,"38/120 (Lang+Read), 19/60 (Listen)",115,Japan Student Visa & SSW,https://nihongobd.com/exam/exam-11
+JLPT,N3,180,95,"19/60 each (Vocab, Read, Listen)",140,Vocational School & Work,https://nihongobd.com/exam/n3-01
+JLPT,N2,180,90,"19/60 each (Vocab, Read, Listen)",155,University & Engineer Visa,https://nihongobd.com/exam/n2-01
+JLPT,N1,180,100,"19/60 each (Vocab, Read, Listen)",170,HSP Visa & Senior Roles,https://nihongobd.com/jlpt-n1-mock-test
+NAT-TEST,5Q (N5),180,80,"19/60 sectional minimum",90,Urgent COE (6 exams/year),https://nihongobd.com/nat-n5-mock-test
+NAT-TEST,4Q (N4),180,90,"19/60 sectional minimum",105,Language School COE & SSW,https://nihongobd.com/nat-n4-mock-test
+JFT-Basic,A2 (SSW),250,200,"Combined 250-point CBT scale",60,SSW (Tokutei Ginou) Work Visa,https://nihongobd.com/jft-basic-mock-test
+SSW Skill Test,Caregiver (Kaigo),100,60,"60% sector benchmark",20,SSW Nursing Care Visa,https://nihongobd.com/ssw-career
